@@ -1,0 +1,2 @@
+Se pidio crear el juego "Dots", el cual consiste en unir figuras geometricas por medio de lineas y puntos de un tablero.
+El juego se debia implementar usando listas simples en sus logica, ademas de contar con una conexion por medio de "Sockets" para que se pudiera jugar de forma competitiva desde dos computadoras diferentes clientes manejadas por un servidor.
