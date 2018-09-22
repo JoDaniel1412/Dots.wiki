@@ -1,0 +1,1 @@
+![](https://github.com/JoDaniel1412/Dots/blob/master/imagenes/Diagrama%20de%20clases%20Dots.png)
