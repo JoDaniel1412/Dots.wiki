@@ -1,3 +1,3 @@
-Para la logica del proyecto se planteo usar la logica de listas enlazadas de forma simple de forma que se enlazaran ocho veces, formando una lista octalmente enlazada.
+Para la logica del proyecto se planteo usando listas simples, pero con un cambio de tal forma que se pudieran enlazar octalmente y asi manejar las diferentes posibilidades a la hora de formular la logica
 
 Se busco la implementacion de una lista de listas para poder manejar la malla del juego y tener control sobre esta en todo momento. Tambien se uso un nodo guia desde el cual se es posible orientar a traves del resto de nodos, esto con el fin de localizar posiciones a la hora de formar figuras de una forma mas eficiente.
