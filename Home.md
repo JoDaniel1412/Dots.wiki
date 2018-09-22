@@ -6,4 +6,4 @@ CE 1103
 
 Profesor:Isaac Ramirez
 
-Estudiantes: Jesus Sandoval, Jose Acuna, Fabian Ramirez
+Estudiantes: Jesus Sandoval(2018203706), Jose Acuna(1028145020), Fabian Ramirez(2018099536)
