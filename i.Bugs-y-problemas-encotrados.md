@@ -1,0 +1,1 @@
+A lo largo del trabajo se encontraron varios problemas, el mas remarcable fue al momento de implementar la logica en el servidor, al intentarlo disparaba un error de recursion infinita debido a como se estaba intentanto planetar, en ultima instancia el error se pudo solucionar de forma satisfactoria
